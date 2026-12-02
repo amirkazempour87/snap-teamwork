@@ -1,0 +1,1186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+body {
+    direction: rtl;
+    font-family: iransans_Light;
+}
+
+@font-face {
+    font-family: iransans_Bold;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Bold-s.325_ocxrc7rcv.woff2);
+}
+
+@font-face {
+    font-family: iransans_DemiBold;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_DemiBold-s.1gp9512r820g6.woff2);
+}
+
+@font-face {
+    font-family: iransans_Light;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Light-s.0z0_0f275mz4d.woff2);
+}
+
+@font-face {
+    font-family: iransans_Medium;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Medium-s.3wgtx-f_-4ogo.woff2);
+}
+
+@font-face {
+    font-family: iransans_Regular;
+    src: url(../snap-drivers-gym-fonts/IRANSansX_Regular-s.0jc2ivggkhmip.woff2);
+}
+
+/* ************************************************************** */
+/* start header */
+/* main>a>img {
+    width: 100%;
+    height: 8vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+} */
+
+main>header>div.header-wrapper {
+    width: 100%;
+    height: 10.4vh;
+    border: #fff;
+    border-bottom: 0.1vw solid rgba(0, 0, 0, 0.096);
+    position: absolute;
+    top: 0%;
+    position: fixed;
+    z-index: 1;
+    background: #fff;
+}
+
+main>header>div.header-wrapper>ul.logo>a>img {
+    width: 5.4%;
+    height: 6vh;
+    position: absolute;
+    left: 14.4%;
+    top: 20%;
+}
+
+main>header>div.header-wrapper>ul.input>input {
+    width: 15.7%;
+    height: 6.8vh;
+    border-radius: 1vw;
+    border: 0.1vw solid rgba(0, 0, 0, 0.1);
+    outline: none;
+    position: absolute;
+    left: 21%;
+    top: 16%;
+    z-index: -1;
+}
+
+main>header>div.header-wrapper>ul.input>input::placeholder {
+    position: relative;
+    right: 13%;
+    font-family: iransans_Regular;
+    font-size: 0.8vw;
+}
+
+main>header>div.header-wrapper>ul.input>svg {
+    width: 3%;
+    height: 3vh;
+    position: absolute;
+    left: 20.1%;
+    top: 35%;
+    color: #0000007c;
+}
+
+main>header>div.header-wrapper>ul.menu>nav {
+    position: absolute;
+    right: 15%;
+    top: 35%;
+}
+
+main>header>div.header-wrapper>ul.menu>nav>ul {
+    font-size: 0.9vw;
+}
+
+main>header>div.header-wrapper>ul.menu>nav>ul>li {
+    display: inline-block;
+    margin-left: 1.3vw;
+    font-family: iransans_DemiBold;
+}
+
+main>header>div.header-wrapper>ul.menu>nav>ul>li>a {
+    text-decoration: none;
+    color: #374151;
+    transition: 0.2s;
+}
+
+main>header>div.header-wrapper>ul.menu>nav>ul>li>a:hover {
+    color: #0284C7;
+}
+
+/* finish header */
+/* ************************************************************** */
+
+div.snapbox-snap-drivers>div.wrapper {
+    width: 100%;
+    height: 8.5vh;
+    border: 0.1vw solid #0000001e;
+    border-top: #fff;
+    margin-top: 4.7%;
+    position: relative;
+}
+
+div.snapbox-snap-drivers>div.wrapper>div.right-part {
+    width: 50%;
+    height: 0.2vh;
+    background: blue;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    text-align: center;
+}
+
+div.snapbox-snap-drivers>div.wrapper>div.right-part>h2 {
+    font-size: 1.3vw;
+    margin-top: -5%;
+    font-weight: 500;
+    font-family: iransans_Medium;
+    font-size: 1.1vw;
+    color: #0048d9;
+}
+
+div.snapbox-snap-drivers>div.wrapper>div.right-part>svg {
+    width: 3%;
+    height: 3vh;
+    position: absolute;
+    left: 57%;
+    margin-top: -3.1%;
+}
+
+
+
+div.snapbox-snap-drivers>div.wrapper>div.left-part {
+    width: 50%;
+    height: 0.2vh;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    text-align: center;
+}
+
+
+div.snapbox-snap-drivers>div.wrapper>div.left-part>h2 {
+    font-size: 1.3vw;
+    margin-top: -5%;
+    font-weight: 500;
+    font-family: iransans_Medium;
+    font-size: 1vw;
+}
+
+div.snapbox-snap-drivers>div.wrapper>div.left-part>svg {
+    width: 3%;
+    height: 3vh;
+    position: absolute;
+    left: 56.2%;
+    margin-top: -4.7%;
+}
+
+/* ************************************************************** */
+
+
+
+
+/* *************************************************************** */
+/* start section snap drivers */
+section.snap-drivers {
+    width: 100%;
+    height: 45vh;
+    /* background: #000; */
+    position: relative;
+}
+
+section.snap-drivers>div.wrapper {
+    width: 80%;
+    height: 40vh;
+    /* background: red; */
+    position: absolute;
+    right: 10%;
+    top: 5.5%;
+}
+
+section.snap-drivers>div.wrapper>div.top-part>div {
+    width: 15.5%;
+    height: 18vh;
+    /* background: #4e17d8; */
+    display: inline-block;
+    /* border: 2px solid #000; */
+    position: relative;
+    right: 2.5%;
+    margin-top: 1%;
+}
+
+section.snap-drivers>div.wrapper>div.bottom-part>div {
+    width: 14%;
+    height: 18vh;
+    /* background: #4e17d8; */
+    display: inline-block;
+    /* border: 2px solid black; */
+    position: relative;
+    right: 21%;
+    margin-top: 1%;
+}
+
+section.snap-drivers>div.wrapper>div.top-part>div>a>img {
+    width: 30%;
+    height: 8.5vh;
+    object-fit: cover;
+    position: relative;
+    right: 35%;
+    top: 35%;
+}
+
+section.snap-drivers>div.wrapper>div.top-part>div>p {
+    font-size: 1vw;
+    position: relative;
+    top: 37%;
+    text-align: center;
+    font-family: iransans_Light;
+}
+
+section.snap-drivers>div.wrapper>div.bottom-part>div>a>img {
+    width: 32%;
+    height: 8vh;
+    object-fit: cover;
+    position: relative;
+    right: 35%;
+    top: 35%;
+}
+
+section.snap-drivers>div.wrapper>div.bottom-part>div>p {
+    font-size: 0.7vw;
+    position: relative;
+    top: 50%;
+    text-align: center;
+    font-family: iransans_Light;
+}
+
+/* finish section snap-drivers */
+/* ************************************************************ */
+
+
+
+/* ************************************************************** */
+/* section img wrapper */
+div.img-wrapper {
+    width: 100%;
+    height: 60vh;
+    /* background: #000; */
+    margin-top: 0.3%;
+    position: relative;
+}
+
+div.img-wrapper>a>img {
+    width: 74%;
+    height: 60vh;
+    object-fit: cover;
+    position: absolute;
+    left: 13%;
+    top: 5%;
+    border-radius: 1vw;
+}
+
+div.img-wrapper>a>svg:nth-of-type(2) {
+    width: 2.7%;
+    height: 5.7vh;
+    position: absolute;
+    left: 13.5%;
+    top: 50%;
+    background: #ffffffcc;
+    padding: 0.6%;
+    border-radius: 50%;
+    transition: 0.3s;
+    text-align: center;
+}
+
+div.img-wrapper>a>svg:nth-of-type(1) {
+    width: 2.7%;
+    height: 5.7vh;
+    position: absolute;
+    right: 13.5%;
+    top: 50%;
+    background: #ffffffcc;
+    padding: 0.6%;
+    border-radius: 50%;
+    transition: 0.3s;
+    text-align: center;
+}
+
+div.img-wrapper>a>svg:hover {
+    background: #fff;
+}
+
+
+
+/* ************************************************************** */
+/* ************************************************************** */
+/* start section gym drivers takhfif  */
+section.gym-drivers-takhfif {
+    width: 100%;
+    height: 50vh;
+    margin-top: 4%;
+    position: relative;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.top-part {
+    width: 80%;
+    height: 5vh;
+    position: absolute;
+    top: 7%;
+    right: 10%;
+
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.top-part>h2 {
+    text-align: right;
+    font-family: iransans_Light;
+    font-size: 1vw;
+    color: #111827;
+    position: relative;
+    right: 7%;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.top-part>span>a {
+    color: #397BFF;
+    font-size: 0.9vw;
+    position: absolute;
+    left: 5%;
+    top: -5%;
+    font-family: iransans_demibold;
+    text-decoration: none;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.center-part {
+    width: 80%;
+    height: 11vh;
+    position: absolute;
+    top: 17%;
+    right: 10%;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.center-part>div.your-city {
+    width: 75%;
+    /* height: 11vh; */
+    position: absolute;
+    right: 5%;
+    padding: 1.6%;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.center-part>div.your-city>span {
+    font-size: 1vw;
+    color: #252A3C;
+    text-align: right;
+    position: relative;
+    top: 25%;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.center-part>div.your-city>button {
+    border: 0.1vw solid #D8DCE6;
+    border-radius: 1.5vw;
+    padding: 0.9% 2%;
+    text-align: center;
+    font-family: iransans_Demibold;
+    color: #252A3C;
+    position: relative;
+    right: 1%;
+    margin-left: 0.8%;
+    background: #fff;
+    font-size: 0.9vw;
+}
+
+
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part {
+    width: 80%;
+    height: 28vh;
+    position: absolute;
+    top: 39%;
+    right: 10%;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div {
+    width: 29%;
+    height: 22vh;
+    /* background: #000; */
+    border-radius: 1vw;
+    display: inline-block;
+    margin-left: 1%;
+    position: relative;
+    right: 5%;
+    top: 11%;
+    border: 0.1vw solid #0000002a;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>a>img {
+    width: 28%;
+    height: 14vh;
+    object-fit: cover;
+    position: absolute;
+    top: 8%;
+    right: 3%;
+    border-radius: 0.3vw;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>h3 {
+    font-size: 0.9vw;
+    color: #252A3C;
+    position: relative;
+    top: 8%;
+    right: 35%;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>h3>a {
+    text-decoration: none;
+    color: #252A3C;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>p>a {
+    font-size: 0.8vw;
+    position: absolute;
+    top: 23%;
+    right: 35%;
+    text-decoration: none;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>span>a {
+    font-size: 0.8vw;
+    position: absolute;
+    top: 78%;
+    right: 3%;
+    background: #DF1D17;
+    border-radius: 2vw;
+    padding: 1% 3%;
+    color: #fff;
+    font-family: iransans_demibold;
+    text-decoration: none;
+}
+
+section.gym-drivers-takhfif>div.gym-drivers-takhfif-wrapper>div.bottom-part>div>span:nth-of-type(2)>a {
+    color: #0048D9;
+    background: none;
+    margin-right: 79%;
+    margin-top: -1%;
+    font-size: 0.9vw;
+    text-decoration: none;
+}
+
+/*end gym-drivers-takhfif*/
+
+
+/* ************************************************************ */
+/* ************************************************************ */
+/* start  amozesh section*/
+section.amozesh {
+    width: 100%;
+    height: 60vh;
+    position: relative;
+    margin-top: -3%;
+}
+
+section.amozesh>div.amozesh-wrapper {
+    width: 80%;
+    height: 50vh;
+    position: absolute;
+    right: 10%;
+    top: 9%;
+}
+
+section.amozesh>div.amozesh-wrapper>div.top-part {
+    width: 100%;
+    height: 6vh;
+    position: relative;
+    top: 8%;
+}
+
+section.amozesh>div.amozesh-wrapper>div.top-part>h2 {
+    font-size: 1vw;
+    color: #252A3C;
+    position: relative;
+    right: 6%;
+}
+
+section.amozesh>div.amozesh-wrapper>div.top-part>span>a {
+    text-decoration: none;
+    font-size: 0.9vw;
+    color: #397BFF;
+    position: absolute;
+    left: 5%;
+    top: 0;
+    font-family: iransans_demibold;
+}
+
+section.amozesh>div.amozesh-wrapper>div.grid-min {
+    width: 21%;
+    height: 18vh;
+    display: inline-block;
+    margin-left: 1.2%;
+    position: relative;
+    right: 5.6%;
+    top: 42%;
+    border-radius: 0 0 1vw 1vw;
+    border: 0.1vw solid #0000002a;
+    transition: 0.4s;
+    transition-duration: 0.15s;
+}
+
+section.amozesh>div.amozesh-wrapper>div.grid-min:hover {
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.14);
+}
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>a>img {
+    width: 100%;
+    height: 17vh;
+    object-fit: cover;
+    display: inline-block;
+    position: relative;
+    right: 0;
+    top: -90%;
+    border-radius: 1vw 1vw 0 0;
+}
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>h3>a {
+    font-size: 0.9vw;
+    color: #252A3C;
+    position: absolute;
+    top: 17%;
+    right: 5%;
+    line-height: 170%;
+    text-decoration: none;
+}
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>span>a {
+    text-decoration: none;
+    font-size: 0.8vw;
+    color: #686C79;
+    position: relative;
+    top: -27%;
+    right: 5%;
+}
+
+section.amozesh>div.amozesh-wrapper>div.grid-min>span:nth-of-type(2)>a {
+    color: #0048D9;
+    text-align: left;
+    position: relative;
+    right: 42%;
+    font-family: iransans_demibold;
+}
+
+
+/* finish the amozesh section */
+/* **************************************************************** */
+/* **************************************************************** */
+
+/* start div double-img */
+div.double-img {
+    width: 100%;
+    height: 30vh;
+    position: relative;
+    margin-top: -3%;
+}
+
+div.double-img>div.wrapper {
+    width: 80%;
+    height: 28vh;
+    position: absolute;
+    right: 10%;
+    top: 3%;
+}
+
+div.double-img>div.wrapper>a>img {
+    width: 44%;
+    height: 24vh;
+    object-fit: cover;
+    display: inline-block;
+    margin-left: 0.2%;
+    border-radius: 1vw;
+    position: relative;
+    right: 5.8%;
+    top: 9%;
+}
+
+
+/* **************************************************************** */
+/* **************************************************************** */
+/* start snap-news section */
+section.snap-news {
+    width: 100%;
+    height: 60vh;
+    position: relative;
+    top: 80%;
+}
+
+section.snap-news>div.snap-news-wrapper {
+    width: 80%;
+    height: 50vh;
+    position: absolute;
+    right: 10%;
+    top: 9%;
+}
+
+section.snap-news>div.snap-news-wrapper>div.top-part {
+    width: 100%;
+    height: 6vh;
+    position: relative;
+    top: 8%;
+}
+
+section.snap-news>div.snap-news-wrapper>div.top-part>h2 {
+    font-size: 1vw;
+    color: #252A3C;
+    position: relative;
+    right: 6%;
+}
+
+section.snap-news>div.snap-news-wrapper>div.top-part>span>a {
+    text-decoration: none;
+    font-size: 0.9vw;
+    color: #397BFF;
+    position: absolute;
+    left: 5%;
+    top: 0;
+    font-family: iransans_demibold;
+}
+
+section.snap-news>div.snap-news-wrapper>div.grid-min {
+    width: 21%;
+    height: 18vh;
+    display: inline-block;
+    margin-left: 1.2%;
+    position: relative;
+    right: 5.6%;
+    top: 42%;
+    border-radius: 0 0 1vw 1vw;
+    border: 0.1vw solid #0000002a;
+    transition: 0.4s;
+    transition-duration: 0.15s;
+}
+
+section.snap-news>div.snap-news-wrapper>div.grid-min:hover {
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.14);
+}
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>a>img {
+    width: 100%;
+    height: 17vh;
+    object-fit: cover;
+    display: inline-block;
+    position: relative;
+    right: 0;
+    top: -90%;
+    border-radius: 1vw 1vw 0 0;
+}
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>h3>a {
+    font-size: 0.9vw;
+    color: #252A3C;
+    position: absolute;
+    top: 17%;
+    right: 5%;
+    line-height: 170%;
+    text-decoration: none;
+}
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>span>a {
+    text-decoration: none;
+    font-size: 0.8vw;
+    color: #686C79;
+    position: relative;
+    top: -27%;
+    right: 5%;
+}
+
+section.snap-news>div.snap-news-wrapper>div.grid-min>span:nth-of-type(2)>a {
+    color: #0048D9;
+    text-align: left;
+    position: relative;
+    right: 42%;
+    font-family: iransans_demibold;
+}
+
+
+/* finish the snap-news section */
+/* ************************************************************** */
+/* ************************************************************** */
+
+/* start radio-snap section */
+section.radio-snap {
+    width: 100%;
+    height: 80vh;
+    position: relative;
+    top: 65%;
+}
+
+section.radio-snap>div.radio-snap-wrapper {
+    width: 75%;
+    height: 70vh;
+    position: absolute;
+    right: 12.5%;
+    top: 5%;
+}
+
+section.radio-snap>div.radio-snap-wrapper>button:nth-of-type(1) {
+    width: 50%;
+    height: 7vh;
+    /* background: green; */
+    display: inline-block;
+    outline: none;
+    border: none;
+    border-bottom: 0.2vw solid #000;
+    margin-left: -0.5%;
+    position: relative;
+    top: -1.5%;
+}
+section.radio-snap>div.radio-snap-wrapper>button>span:nth-of-type(1){
+    text-align: center;
+    font-size: 0.9vw;
+    font-family: iransans_demibold;
+    color: #252A3C;
+}
+section.radio-snap>div.radio-snap-wrapper>button>span:nth-of-type(1)>img{
+    width: 4.5%;
+    height: 3.5vh;
+    object-fit: cover;
+    position: absolute;
+    right: 41%;
+    top: 25%;
+}
+
+section.radio-snap>div.radio-snap-wrapper>button:nth-of-type(2) {
+    border: none;
+    /* background: yellow; */
+    width: 50%;
+    height: 7vh;
+    outline: none;
+    display: inline-block;
+    /* border-bottom: 0.2vw solid #000; */
+}
+section.radio-snap>div.radio-snap-wrapper>button:nth-of-type(2)>span>svg{
+    color: #686C79;
+}
+section.radio-snap>div.radio-snap-wrapper>div.top-part{
+    width: 100%;
+    height: 8vh;
+    margin-top: -0.6%;
+    padding: 1.5%;
+    position: relative;
+}
+section.radio-snap>div.radio-snap-wrapper>div.top-part>h3{
+    text-align: right;
+    font-size: 1vw;
+    position: absolute;
+    right: 0;
+}
+section.radio-snap>div.radio-snap-wrapper>div.top-part>span{
+    font-size: 0.9vw;
+    position: absolute;
+    left: 1%;
+    color: #397BFF;
+    font-family: iransans_demibold;
+}
+
+section.radio-snap>div.radio-snap-wrapper>div.flex-item{
+    width: 40%;
+    height: 17vh;
+    border: none;
+    border-bottom: 0.1vw solid rgb(207, 209, 212);
+    position: relative;
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item:nth-last-child(1){
+    border-bottom: none;
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>img{
+    width: 19%;
+    height: 13vh;
+    object-fit: cover;
+    border-radius: 0.5vw;
+    position: relative;
+    right: 3%;
+    top: 11%;
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>h3{
+    font-size: 0.9vw;
+    position: absolute;
+    top: 20%;
+    right: 25%;
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>span{
+    font-size: 0.8vw;
+    position: absolute;
+    top: 40%;
+    right: 30%;   
+}
+section.radio-snap>div.radio-snap-wrapper>div.flex-item>span>svg{
+    position: absolute;
+    top: 50%;
+    left: 110%;
+    color: #0000005f;
+}
+
+
+
+/* finish radio snap section */
+/* ********************************************************************** */
+/* ********************************************************************** */
+
+/* start double-img2 div */
+div.double-img2{
+    width: 100%;
+    height: 45vh;
+    position: relative;
+    top: 30%;
+}
+div.double-img2>div.double-img-wrapper{
+    width: 40%;
+    height: 25vh;
+    position: absolute;
+    left: calc(50% - 20%);
+    top: calc(50% - 12.5vh);
+}
+div.double-img2>div.double-img-wrapper>a>img{
+    width: 40%;
+    height: 25vh;
+    border-radius: 1vw;
+    object-fit: cover;
+    position: relative;
+    right: 9%;
+    margin-left: 2%;
+}
+
+/* finish double img 2 div */
+/* *************************************************************** */
+/* *************************************************************** */
+
+
+
+/* start special-new-user section  */
+section.special-new-user {
+    width: 100%;
+    height: 60vh;
+    position: relative;
+    margin-top: -1%;
+}
+
+section.special-new-user>div.special-new-user-wrapper {
+    width: 80%;
+    height: 50vh;
+    position: absolute;
+    right: 10%;
+    top: 9%;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.top-part {
+    width: 100%;
+    height: 6vh;
+    position: relative;
+    top: 8%;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.top-part>h2 {
+    font-size: 1vw;
+    color: #252A3C;
+    position: relative;
+    right: 6%;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.top-part>span>a {
+    text-decoration: none;
+    font-size: 0.9vw;
+    color: #397BFF;
+    position: absolute;
+    left: 5%;
+    top: 0;
+    font-family: iransans_demibold;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.grid-min {
+    width: 21%;
+    height: 18vh;
+    display: inline-block;
+    margin-left: 1.2%;
+    position: relative;
+    right: 5.6%;
+    top: 42%;
+    border-radius: 0 0 1vw 1vw;
+    border: 0.1vw solid #0000002a;
+    transition: 0.4s;
+    transition-duration: 0.15s;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.grid-min:hover {
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.14);
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.grid-min>a>img {
+    width: 100%;
+    height: 17vh;
+    object-fit: cover;
+    display: inline-block;
+    position: relative;
+    right: 0;
+    top: -90%;
+    border-radius: 1vw 1vw 0 0;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.grid-min>h3>a {
+    font-size: 0.9vw;
+    color: #252A3C;
+    position: absolute;
+    top: 17%;
+    right: 5%;
+    line-height: 170%;
+    text-decoration: none;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.grid-min>span>a {
+    text-decoration: none;
+    font-size: 0.8vw;
+    color: #686C79;
+    position: relative;
+    top: -27%;
+    right: 5%;
+}
+
+section.special-new-user>div.special-new-user-wrapper>div.grid-min>span:nth-of-type(2)>a {
+    color: #0048D9;
+    text-align: left;
+    position: relative;
+    right: 42%;
+    font-family: iransans_demibold;
+}
+/* finish the special new user section */
+/* ******************************************************* */
+/* ******************************************************* */
+
+
+
+/* start download update app */
+div.download-update-app{
+    width: 100%;
+    height: 60vh;
+    background: #EFEEF6;
+    position: relative;
+    top: 5%;
+}
+div.download-update-app>div.download-update-app-wrapper>div.left-part{
+    width: 40%;
+    height: 60vh;
+    position: absolute;
+    left: 0;
+}
+div.download-update-app>div.download-update-app-wrapper>div.left-part>img{
+    width: 42%;
+    height: 46vh;
+    object-fit: cover;
+    position: absolute;
+    top: 13%;
+    right: 10%;
+}
+div.download-update-app>div.download-update-app-wrapper>div.right-part{
+    width: 60%;
+    height: 60vh;
+    position: absolute;
+    right: 0;
+}
+div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper{
+    width: 70%;
+    height: 30vh;
+    position: absolute;
+    top: 30%;
+    right: 30%;
+    text-align: right;
+    line-height: 390%;
+    color: #252A3C;
+}
+div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>h2{
+    font-size: 1.5vw;
+    font-family: iransans_demibold;
+}
+div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>p{
+    font-family: iransans_Regular;
+    font-size: 1vw;
+}
+div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>a{
+    width: 15%;
+    height: 7vh;
+    border-radius: 0.4vw;
+    text-decoration: none;
+    color: #fff;
+    background: #0048D9;
+    padding: 1.9% 1.8%;
+    position: relative;
+    top: 3%;
+    transition-duration: 0.15s;
+    font-size: 1vw;
+}
+div.download-update-app>div.download-update-app-wrapper>div.right-part>div.wrapper>a:hover{
+    background: #1758DC;
+}
+
+/* finish the  download-update-app section*/
+/* ***************************************************************** */
+/* ***************************************************************** */
+
+
+/* start footer */
+footer{
+    width: 100%;
+    height: 40vh;
+}
+
+footer>div.footer-wrapper{
+    width: 80%;
+    height: 45vh;
+    position: relative;
+    right: 10%;
+    top: 7%;
+}
+footer>div.footer-wrapper>div.left{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    left: 0;
+}
+footer>div.footer-wrapper>div.left>h4{
+    text-align: right;
+    font-size: 1.2vw;
+    color: #111827;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.left>ul{
+    margin-top: 26%;
+}
+footer>div.footer-wrapper>div.left>ul>li>a{
+    text-decoration: none;
+    color: #374151;
+    list-style-type: none;
+    font-size: 1.1vw;
+    line-height: 220%;
+}
+
+
+
+
+
+
+
+
+footer>div.footer-wrapper>div.center>h4{
+    text-align: right;
+    font-size: 1.2vw;
+    color: #111827;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.center>ul{
+    margin-top: 26%;
+}
+footer>div.footer-wrapper>div.center>ul>li>a{
+    text-decoration: none;
+    color: #374151;
+    list-style-type: none;
+    font-size: 1.1vw;
+    line-height: 220%;
+}
+footer>div.footer-wrapper>div.center{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    left: 26%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer>div.footer-wrapper>div.right>h4{
+    text-align: right;
+    font-size: 1.2vw;
+    color: #111827;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.right>ul{
+    margin-top: 26%;
+}
+footer>div.footer-wrapper>div.right>ul>li>a{
+    text-decoration: none;
+    color: #374151;
+    list-style-type: none;
+    font-size: 1.1vw;
+    line-height: 220%;
+}
+footer>div.footer-wrapper>div.right{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    left: 52%;
+}
+
+
+
+
+
+footer>div.footer-wrapper>div.right-icon{
+    width: 22%;
+    height: 45vh;
+    position: absolute;
+    right: 0;
+}
+footer>div.footer-wrapper>div.right-icon>img{
+    width: 48%;
+    height: 8vh;
+    object-fit: cover;
+    position: relative;
+    top: 20%;
+}
+footer>div.footer-wrapper>div.right-icon>div.icon{
+    width: 100%;
+    height: 5vh;
+    position: relative;
+    top: 28%;
+}
+footer>div.footer-wrapper>div.right-icon>div.icon>a>img{
+    width: 10%;
+    height: 3.3vh;
+    object-fit: cover;
+    display: inline-block;
+    margin-left: 10%;
+    position: relative;
+    top: 15%;
+}
+footer>div.footer-wrapper>div.right-icon>div.p-text{
+    width: 100%;
+    height: 10vh;
+    position: relative;
+    top: 35%;
+    color: #A6ADB7;
+    font-size: 1.1vw;
+}
+footer>div.footer-wrapper>div>ul>li>a{
+    transition-duration: 0.15s;
+}
+footer>div.footer-wrapper>div>ul>li>a:hover{
+    color: #0369A1;
+}
