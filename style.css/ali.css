@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+
+body {
+    font-family: "Vazirmatn", sans-serif;
+    direction: rtl;
+}
+
+nav {
+    height: 77px;
+    border-bottom: #c4c6cc 0.4px solid;
+    box-shadow: 5px 5px 10px rgb(226, 222, 222);
+    width: 100%;
+    position: fixed;
+
+    background-color: #fff;
+    z-index: 100;
+}
+
+p {
+    position: relative;
+    right: 60px;
+    color: #686c79;
+    text-decoration: none;
+    margin-right: 20px;
+    display: inline-block;
+}
+
+
+
+p:nth-child(2) {
+    width: 61px;
+    height: 48px;
+}
+
+
+p:nth-child(3) {
+    width: 89px;
+    height: 48px;
+}
+
+
+p:nth-child(4) {
+    width: 54px;
+    height: 48px;
+}
+
+
+p:nth-child(5) {
+    width: 74px;
+    height: 48px;
+}
+
+
+p:nth-child(6) {
+    width: 57px;
+    height: 48px;
+}
+
+p:nth-child(7) {
+    width: 85px;
+    height: 48px;
+}
+
+p:nth-child(8) {
+    width: 115px;
+    height: 48px;
+}
+
+.btn {
+    display: inline-block;
+    width: 180px;
+    height: 40px;
+    border: 0.8px solid #22a958;
+    position: relative;
+    right: 200px;
+    bottom: 17px;
+    border-radius: 10px;
+}
+
+.btn span {
+    color: #22a958;
+
+    position: relative;
+    right: 30px;
+    top: 5px;
+    font-size: 14px;
+}
+
+img {
+    position: relative;
+    right: 50px;
+    top: 10px;
+}
+
+.hero-part {
+    height: 300px;
+    position: relative;
+    top: 100px;
+}
+
+pre {
+    font-family: "Vazirmatn", sans-serif;
+    position: relative;
+    right: 25%;
+    top: 23%;
+    width: 720px;
+    color: #686c79;
+    height: 48px;
+}
+
+h1 {
+    width: 644px;
+    height: 58px;
+    position: relative;
+    right: 25%;
+    top: 15%;
+}
+
+pre span {
+    margin-right: 190px;
+}
+
+.btn-two {
+    width: 132px;
+    height: 48px;
+    background-color: #22a958;
+    border-radius: 13px;
+    position: relative;
+    right: 580px;
+
+}
+
+.btn-two span {
+    display: inline-block;
+    color: #fff;
+    padding: 15px;
+    font-size: 14px;
+    height: 70px;
+    width: 180px;
+}
+
+video {
+    position: relative;
+    right: 300px;
+    top: 50px;
+    width: 694px;
+    height: 396px;
+    border: 10px solid #248a4a;
+    border-radius: 20px;
+}
