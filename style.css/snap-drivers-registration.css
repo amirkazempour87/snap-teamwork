@@ -51,3 +51,53 @@ li.char{
 li.panj{
     color: #686C79;
 }
+
+h1.hero{
+    direction: rtl;
+    padding-right: 12vh;
+    font-size: 2.8vw;
+    padding-top: 12vh;
+}
+
+p.bahar{
+    color: #686C79;
+    direction: rtl;
+    font-size: 1.6vw;
+    padding-top: 4.5vh ;
+    padding-right:12vh ;
+    padding-bottom: 5.2vh;
+}
+
+p.phone{
+    border: 1px solid #4c4f58;
+    color: #686C79;
+    direction: rtl;
+    font-size: 1.3vw;
+    padding-top: 1.6vh;
+    padding-bottom: 1.6vh ;
+    padding-right:2vh ;
+    margin-left: 150vh;
+    margin-right:12vh ;
+    border-radius: 1.2vh;
+    margin-bottom: 4vh;
+}
+
+p.vaght{
+    color: #fff;
+    direction: rtl;
+    border: 1px solid #0048D9;
+    background-color: #0048D9;
+    margin-right: 12vh;
+    margin-left: 150vh;
+    padding-top: 2vh;
+    padding-bottom:2vh;
+    padding-right: 25.5vh;
+    border-radius:1.2vh;
+}
+
+img.qaz{
+    position: absolute;
+    left: 17vh;
+    top: 23vh;
+    border-radius: 4vh;
+}
