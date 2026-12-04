@@ -101,3 +101,17 @@ img.qaz{
     top: 23vh;
     border-radius: 4vh;
 }
+
+h1.madarek{
+    text-align: center;
+    font-size: 2.8vw;
+    margin-top: 23vh;
+}
+
+p.ente{
+    color: #686C79;
+   text-align: center;
+    font-size: 1.6vw;
+    padding-top: 2.5vh;
+}
+
