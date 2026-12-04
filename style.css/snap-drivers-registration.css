@@ -1,0 +1,53 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+body{
+     font-family: "Vazirmatn", sans-serif;
+}
+
+nav{
+    direction: rtl;
+    border: 2px solid #EBECF2;
+    padding-bottom: 4.5vh;
+}
+
+li{
+    display: inline-block;
+    padding-top:4.5vh ;
+}
+
+li svg{
+    position: absolute;
+    top: 2.6vh;
+    display: inline-block;
+    margin-right: 12vh;
+}
+
+li a {
+    margin-right: 6vh;
+}
+
+li.aval{
+    padding-right: 29vh;
+    color: #686C79;
+}
+
+li.doo{
+    color: #686C79;
+}
+
+li.see{
+    color: #686C79;
+}
+
+li.char{
+    color: #686C79;
+}
+
+li.panj{
+    color: #686C79;
+}
