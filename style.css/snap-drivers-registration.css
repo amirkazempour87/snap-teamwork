@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+
+body{
+     font-family: "Vazirmatn", sans-serif;
+}
+
+nav{
+    direction: rtl;
+    border: 2px solid #EBECF2;
+    padding-bottom: 4.5vh;
+}
+
+li{
+    display: inline-block;
+    padding-top:4.5vh ;
+}
+
+li svg{
+    position: absolute;
+    top: 2.6vh;
+    display: inline-block;
+    margin-right: 12vh;
+}
+
+li a {
+    margin-right: 6vh;
+}
+
+li.aval{
+    padding-right: 29vh;
+    color: #686C79;
+}
+
+li.doo{
+    color: #686C79;
+}
+
+li.see{
+    color: #686C79;
+}
+
+li.char{
+    color: #686C79;
+}
+
+li.panj{
+    color: #686C79;
+}
+
+h1.hero{
+    direction: rtl;
+    padding-right: 12vh;
+    font-size: 2.8vw;
+    padding-top: 12vh;
+}
+
+p.bahar{
+    color: #686C79;
+    direction: rtl;
+    font-size: 1.6vw;
+    padding-top: 4.5vh ;
+    padding-right:12vh ;
+    padding-bottom: 5.2vh;
+}
+
+p.phone{
+    border: 1px solid #4c4f58;
+    color: #686C79;
+    direction: rtl;
+    font-size: 1.3vw;
+    padding-top: 1.6vh;
+    padding-bottom: 1.6vh ;
+    padding-right:2vh ;
+    margin-left: 150vh;
+    margin-right:12vh ;
+    border-radius: 1.2vh;
+    margin-bottom: 4vh;
+}
+
+p.vaght{
+    color: #fff;
+    direction: rtl;
+    border: 1px solid #0048D9;
+    background-color: #0048D9;
+    margin-right: 12vh;
+    margin-left: 150vh;
+    padding-top: 2vh;
+    padding-bottom:2vh;
+    padding-right: 25.5vh;
+    border-radius:1.2vh;
+}
+
+img.qaz{
+    position: absolute;
+    left: 17vh;
+    top: 23vh;
+    border-radius: 4vh;
+}
+
+h1.madarek{
+    text-align: center;
+    font-size: 2.8vw;
+    margin-top: 23vh;
+}
+
+p.ente{
+    color: #686C79;
+   text-align: center;
+    font-size: 1.6vw;
+    padding-top: 2.5vh;
+}
+
